@@ -41,6 +41,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -818,7 +819,10 @@ fun WaterSortComposeScreen() {
                         audio.playSfx("button_lick1.wav")
                         activeNavTab = tab
                     },
-                    modifier = Modifier.align(Alignment.BottomCenter)
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .background(Color(0xFF210D3F))
+                        .navigationBarsPadding()
                 )
             }
         } else {
@@ -1096,6 +1100,7 @@ private fun OriginalHomeTab(
             modifier = Modifier
                 .fillMaxSize()
                 .statusBarsPadding()
+                .navigationBarsPadding()
                 .padding(bottom = 92.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
@@ -2040,6 +2045,7 @@ private fun OriginalGameUIScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .navigationBarsPadding()
                     .padding(bottom = 14.dp),
                 horizontalArrangement = Arrangement.spacedBy(36.dp, Alignment.CenterHorizontally),
                 verticalAlignment = Alignment.CenterVertically

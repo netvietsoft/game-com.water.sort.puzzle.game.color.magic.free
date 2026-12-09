@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NextAI Water Sort Magic</string>
+    <string name="app_name">Water sort Puzzle</string>
     <string name="nextai_app_id">NEXTAI_WS_2026_001</string>
 
     <!-- Bottom Navigation Tabs -->
