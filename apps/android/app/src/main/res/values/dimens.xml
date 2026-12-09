@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================== -->
+    <!-- UNITY REFERENCE CANVAS METRICS (1080 x 1920 Portrait)              -->
+    <!-- ================================================================== -->
+    <dimen name="unity_ref_width">1080dp</dimen>
+    <dimen name="unity_ref_height">1920dp</dimen>
+
+    <!-- ================================================================== -->
+    <!-- TOP BAR & BOTTOM NAVIGATION BAR                                    -->
+    <!-- ================================================================== -->
+    <dimen name="hud_top_bar_height">86dp</dimen>
+    <dimen name="hud_coin_pill_width">118dp</dimen>
+    <dimen name="hud_coin_pill_height">36dp</dimen>
+    <dimen name="hud_icon_button_size">48dp</dimen>
+    <dimen name="bottom_nav_bar_height">74dp</dimen>
+    <dimen name="bottom_nav_tab_selected_height">88dp</dimen>
+
+    <!-- ================================================================== -->
+    <!-- HOME TAB (Bg_Home)                                                 -->
+    <!-- ================================================================== -->
+    <dimen name="home_winstreak_bar_width">340dp</dimen>
+    <dimen name="home_winstreak_bar_height">66dp</dimen>
+    <dimen name="home_side_event_btn_size">78dp</dimen>
+    <dimen name="home_play_btn_width">182dp</dimen>
+    <dimen name="home_play_btn_height">98dp</dimen>
+
+    <!-- ================================================================== -->
+    <!-- BOTTLE / PIPE GEOMETRY (Original Unity 160 x 538 Ratio)            -->
+    <!-- ================================================================== -->
+    <dimen name="bottle_default_width">60dp</dimen>
+    <dimen name="bottle_default_height">202dp</dimen>
+    <dimen name="bottle_cork_height">24dp</dimen>
+    <dimen name="bottle_lift_offset">28dp</dimen>
+
+    <!-- ================================================================== -->
+    <!-- SHOP, RANK, JOURNEY & CARD COLLECTION                              -->
+    <!-- ================================================================== -->
+    <dimen name="shop_bundle_card_height">198dp</dimen>
+    <dimen name="shop_coin_row_height">76dp</dimen>
+    <dimen name="rank_switcher_height">72dp</dimen>
+    <dimen name="rank_item_row_height">68dp</dimen>
+    <dimen name="card_theme_item_width">96dp</dimen>
+    <dimen name="card_theme_item_height">104dp</dimen>
+
+    <!-- ================================================================== -->
+    <!-- POPUP MODAL FRAME (SettingUI / TaskUI / Events)                    -->
+    <!-- ================================================================== -->
+    <dimen name="popup_frame_width">352dp</dimen>
+    <dimen name="popup_frame_height">440dp</dimen>
+    <dimen name="popup_header_ribbon_height">78dp</dimen>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Google Play Device and Network Abuse Policy Compliance:
+         100% HTTPS/TLS enforced globally; zero cleartext traffic permitted;
+         trust only official Android system CA store (no user MITM certificates). -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

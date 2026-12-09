@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.1.2",
+  "project": "com.nextai.global.watersort",
+  "brand": "NextAI Global Solution Technology",
+  "status": "RELEASE_READY",
+  "phase": "RELEASE_READY",
+  "revision": 19,
+  "active_tasks": 0,
+  "blocked_tasks": 0,
+  "overallProgressPercent": 100,
+  "activeBackendPort": 4580,
+  "tasksSummary": {
+    "total": 19,
+    "done": 19,
+    "running": 0,
+    "blocked": 0,
+    "rework": 0
+  },
+  "adversarialAudit": {
+    "status": "PASSED",
+    "gatesPassed": 6,
+    "gatesTotal": 6
+  },
+  "playStoreCompliance": {
+    "status": "PASSED",
+    "gatesPassed": 5,
+    "gatesTotal": 5,
+    "targetSdk": 36,
+    "compileSdk": 36,
+    "playBillingVersion": "9.1.0",
+    "releaseAabSizeMb": 73.41,
+    "pageSize16KbSupported": true,
+    "deviceAndNetworkAbuseClean": true
+  },
+  "redesignKit": {
+    "status": "READY",
+    "path": "SOURCE/Redesign",
+    "originalSpritesCount": 723,
+    "xmlResourcesSynced": [
+      "colors.xml",
+      "dimens.xml",
+      "strings.xml",
+      "ui_assets.xml",
+      "ui_asset_catalog.xml",
+      "xml_layouts/*.xml",
+      "DESIGNER_GUIDE.md"
+    ]
+  },
+  "realDeviceVerification": {
+    "device": "SAMSUNG Galaxy A50s (SM_A507FN)",
+    "serial": "192.168.1.13:40857",
+    "installStatus": "Success",
+    "resumedActivity": "com.nextai.global.watersort/.MainActivity"
+  },
+  "updatedAt": "2026-11-04T18:35:00+07:00"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "2.1.2",
+  "hub_title": "NextAI Water Sort Multi-Game Collection Hub",
+  "web_portal_entry": "../apps/web/index.html",
+  "games": [
+    {
+      "id": "nextai-water-sort-magic",
+      "title": "NextAI Water Sort: Color Magic",
+      "package_name": "com.nextai.global.watersort",
+      "folder": "nextai-water-sort-magic",
+      "modes_count": 10,
+      "liquid_colors": 13,
+      "solver": "BFS_CANONICAL_HASH"
+    },
+    {
+      "id": "nextai-water-sort-master",
+      "title": "NextAI Water Sort Master: Color Match",
+      "package_name": "com.nextai.solution.watersort.master",
+      "folder": "nextai-water-sort-master",
+      "modes_count": 6,
+      "liquid_colors": 12,
+      "solver": "BFS_CANONICAL_HASH"
+    },
+    {
+      "id": "nextai-water-sort-offline",
+      "title": "NextAI Water Sort: Offline Zen Puzzle",
+      "package_name": "com.nextai.technology.watersort.offline",
+      "folder": "nextai-water-sort-offline",
+      "modes_count": 4,
+      "liquid_colors": 13,
+      "solver": "BFS_CANONICAL_HASH"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    100% Original Unity UI Asset & Hierarchy Catalog (Designer Redesign Manifest)
+    Reference Canvas: 1080 x 1920 Portrait
+    Every screen, panel, button, badge, and bottle layer maps 1:1 to an original extracted sprite/texture
+    and a color token in res/values/colors.xml.
+-->
+<ui-asset-catalog
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    referenceWidth="1080"
+    referenceHeight="1920">
+
+    <screen id="Bg_Home" layout="@layout/activity_main_hub" backgroundTexture="@string/asset_tex_home_bg">
+        <layer id="TopBar" sprite="@string/asset_sprite_top_bar_bg" rect="0,0,1080,224" />
+        <layer id="ProfileBtn" sprite="@string/asset_sprite_avatar_default" frameSprite="@string/asset_sprite_avatar_frame" rect="38,59,105,105" />
+        <layer id="CoinPill" sprite="@string/asset_sprite_coin_pill_bg" iconSprite="@string/asset_sprite_coin_icon" addSprite="@string/asset_sprite_add_icon" rect="222,62,315,96" />
+        <layer id="LifePill" sprite="@string/asset_sprite_coin_pill_bg" iconSprite="@string/asset_sprite_life_icon" rect="594,62,315,96" />
+        <layer id="SettingBtn" sprite="@string/asset_sprite_hud_btn_bg" iconSprite="@string/asset_sprite_icon_setting" rect="926,47,126,129" />
+        <layer id="WinStreakBar" sprite="@string/asset_sprite_winstreak_bg" slice="true" rect="65,260,950,183" />
+        <layer id="CenterLogo" sprite="@string/asset_sprite_home_logo" rect="212,620,656,568" />
+        <layer id="PlayLevelBtn" frameSprite="@string/asset_sprite_play_btn_frame" faceSprite="@string/asset_sprite_play_btn_face" slice="true" rect="292,1351,496,273" />
+        <layer id="BottomNavBar" sprite="@string/asset_sprite_nav_bar_bg" selectedSprite="@string/asset_sprite_nav_selected_bg" rect="0,1715,1080,205" />
+    </screen>
+
+    <screen id="Bg_Shop" layout="@layout/view_tab_shop" backgroundTexture="@string/asset_tex_shop_bg">
+        <layer id="NoAdsBanner" sprite="@string/asset_sprite_shop_noads_banner" actionBtn="@string/asset_sprite_shop_btn_pink" rect="0,230,1080,224" />
+        <layer id="SuperBundle" sprite="@string/asset_sprite_shop_bundle_card" innerSprite="@string/asset_sprite_shop_bundle_inner" glowSprite="@string/asset_sprite_shop_bundle_glow" tagSprite="@string/asset_sprite_shop_bundle_tag" actionBtn="@string/asset_sprite_shop_btn_gold" slice="true" rect="65,470,950,555" />
+        <layer id="CoinPackRow" sprite="@string/asset_sprite_shop_coin_row_bg" actionBtn="@string/asset_sprite_shop_btn_green" slice="true" rect="65,1045,950,214" />
+    </screen>
+
+    <screen id="Bg_Rank" layout="@layout/view_tab_rank" backgroundTexture="@string/asset_tex_rank_bg">
+        <layer id="AreaWorldSwitcher" outerSprite="@string/asset_sprite_rank_switch_outer" innerSprite="@string/asset_sprite_rank_switch_inner" trackSprite="@string/asset_sprite_rank_switch_track" activeSprite="@string/asset_sprite_rank_switch_active" slice="true" rect="20,215,1040,207" />
+        <layer id="RankItemNormal" sprite="@string/asset_sprite_rank_row_normal" badgeSprite="@string/asset_sprite_rank_row_normal_lvl" slice="true" rect="20,440,1040,190" />
+        <layer id="RankItemOwner" sprite="@string/asset_sprite_rank_row_owner" badgeSprite="@string/asset_sprite_rank_row_owner_lvl" slice="true" rect="20,1490,1040,190" />
+    </screen>
+
+    <screen id="Bg_Journey" layout="@layout/view_tab_journey" backgroundTexture="@string/asset_tex_journey_bg2">
+        <layer id="TopDecor" sprite="@string/asset_sprite_journey_top_decor" rect="0,200,1080,68" />
+        <layer id="JourneyThemeDoor" frameSprite="@string/asset_sprite_journey_door_frame" bannerSprite="@string/asset_sprite_journey_big_banner" rect="246,320,588,821" />
+        <layer id="JourneyPropCard" doneSprite="@string/asset_sprite_journey_prop_done" lockedSprite="@string/asset_sprite_journey_prop_locked" slice="true" rect="80,1180,280,204" />
+    </screen>
+
+    <screen id="Bg_Card" layout="@layout/view_tab_card" backgroundTexture="@string/asset_tex_card_bg">
+        <layer id="TopBanner" backgroundTexture="@string/asset_tex_card_top_bg" titleRibbon="@string/asset_sprite_card_title_ribbon" rewardBanner="@string/asset_sprite_card_reward_banner" torchSprite="@string/asset_sprite_card_torch" dustBtn="@string/asset_sprite_card_dust_btn" rect="0,0,1080,730" />
+        <layer id="ThemeSetItem" crestSprite="@string/asset_sprite_card_theme_crest" ribbonSprite="@string/asset_sprite_card_theme_ribbon" rect="60,820,280,305" />
+    </screen>
+
+    <screen id="GameUI" layout="@layout/fragment_gameplay_water_sort" backgroundTexture="@string/asset_tex_game_bg">
+        <layer id="LevelPill" sprite="@string/asset_sprite_game_level_pill" slice="true" rect="380,60,320,110" />
+        <layer id="BottlePipe" bodySprite="@string/asset_sprite_bottle_body" maskSprite="@string/asset_sprite_bottle_mask" corkSprite="@string/asset_sprite_bottle_cork" rect="0,0,160,538" />
+        <layer id="BottomBoosters" baseSprite="@string/asset_sprite_booster_base" faceSprite="@string/asset_sprite_booster_face" rect="140,1660,800,210" />
+    </screen>
+</ui-asset-catalog>

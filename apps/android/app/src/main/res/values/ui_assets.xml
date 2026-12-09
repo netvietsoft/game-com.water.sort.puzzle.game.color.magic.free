@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================== -->
+    <!-- 1. FULL-SCREEN TEXTURE BACKGROUNDS (assets/original/textures/)     -->
+    <!-- ================================================================== -->
+    <string name="asset_tex_home_bg" translatable="false">mainbg.png</string>
+    <string name="asset_tex_shop_bg" translatable="false">main_shop_bg.png</string>
+    <string name="asset_tex_rank_bg" translatable="false">main_rank_bg.png</string>
+    <string name="asset_tex_journey_bg" translatable="false">journeybg.png</string>
+    <string name="asset_tex_journey_bg2" translatable="false">journeybg2.png</string>
+    <string name="asset_tex_card_bg" translatable="false">card_buttombg.png</string>
+    <string name="asset_tex_card_top_bg" translatable="false">card_topbg.png</string>
+    <string name="asset_tex_game_bg" translatable="false">gamebg.png</string>
+    <string name="asset_tex_game_bg2" translatable="false">gamebg2.png</string>
+    <string name="asset_tex_task_bg" translatable="false">taskmainbg.png</string>
+    <string name="asset_tex_timed_bg" translatable="false">tc_rukou_mainbg.png</string>
+    <string name="asset_tex_worldtree_bg" translatable="false">worldtreebg.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 2. TOP HUD & BOTTOM NAVIGATION SPRITES (assets/original/sprites/)  -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_top_bar_bg" translatable="false">home_topbg.png</string>
+    <string name="asset_sprite_coin_pill_bg" translatable="false">mainui_coiniconbg.png</string>
+    <string name="asset_sprite_coin_icon" translatable="false">mainui_coinicon.png</string>
+    <string name="asset_sprite_life_icon" translatable="false">mainui_lifeicon.png</string>
+    <string name="asset_sprite_add_icon" translatable="false">mainui_addicon.png</string>
+    <string name="asset_sprite_hud_btn_bg" translatable="false">button1.png</string>
+    <string name="asset_sprite_icon_setting" translatable="false">icon_setting.png</string>
+    <string name="asset_sprite_icon_back" translatable="false">icon_back.png</string>
+    <string name="asset_sprite_icon_restart" translatable="false">icon_restart2.png</string>
+    <string name="asset_sprite_avatar_frame" translatable="false">Profile_hidebg.png</string>
+    <string name="asset_sprite_avatar_default" translatable="false">Head_1.png</string>
+
+    <string name="asset_sprite_nav_bar_bg" translatable="false">home_mainbg2.png</string>
+    <string name="asset_sprite_nav_divider" translatable="false">home_mainbg3.png</string>
+    <string name="asset_sprite_nav_selected_bg" translatable="false">home_selectbg.png</string>
+    <string name="asset_sprite_nav_icon_shop" translatable="false">home_icon1_2.png</string>
+    <string name="asset_sprite_nav_icon_rank" translatable="false">home_icon2_2.png</string>
+    <string name="asset_sprite_nav_icon_home" translatable="false">home_icon3_2.png</string>
+    <string name="asset_sprite_nav_icon_journey" translatable="false">home_icon4_2.png</string>
+    <string name="asset_sprite_nav_icon_card" translatable="false">home_icon5_2.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 3. HOME TAB SPRITES (Bg_Home)                                      -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_home_logo" translatable="false">Logo.png</string>
+    <string name="asset_sprite_winstreak_bg" translatable="false">liansheng_mainbg.png</string>
+    <string name="asset_sprite_winstreak_timer_bg" translatable="false">liansheng_jiesuan_jingdu3.png</string>
+    <string name="asset_sprite_winstreak_prog_bg" translatable="false">liansheng_jingdubg.png</string>
+    <string name="asset_sprite_winstreak_prog_fill" translatable="false">liansheng_jingdutiao.png</string>
+    <string name="asset_sprite_winstreak_icon_bg" translatable="false">liansheng_mainiconbg.png</string>
+    <string name="asset_sprite_winstreak_icon" translatable="false">liansheng_mainicon.png</string>
+    <string name="asset_sprite_side_btn_frame" translatable="false">DC_button1.png</string>
+    <string name="asset_sprite_side_btn_ribbon" translatable="false">DC_button2.png</string>
+    <string name="asset_sprite_play_btn_frame" translatable="false">mainbutton1bg.png</string>
+    <string name="asset_sprite_play_btn_face" translatable="false">mainbutton1.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 4. SHOP TAB SPRITES (Bg_Shop / SimpleShopUI)                       -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_shop_noads_banner" translatable="false">shop_gift1bg.png</string>
+    <string name="asset_sprite_shop_noads_badge" translatable="false">shop_gift1bg2.png</string>
+    <string name="asset_sprite_shop_noads_icon" translatable="false">shop_gift1icon.png</string>
+    <string name="asset_sprite_shop_bundle_card" translatable="false">shop_gift2bg2.png</string>
+    <string name="asset_sprite_shop_bundle_inner" translatable="false">shop_gift2bg1.png</string>
+    <string name="asset_sprite_shop_bundle_glow" translatable="false">shop_mainbg1diguang.png</string>
+    <string name="asset_sprite_shop_bundle_tag" translatable="false">shop_gift2biaoqian.png</string>
+    <string name="asset_sprite_shop_coin_row_bg" translatable="false">shop_coinbg.png</string>
+    <string name="asset_sprite_shop_btn_pink" translatable="false">shop_button1.png</string>
+    <string name="asset_sprite_shop_btn_gold" translatable="false">shop_button2.png</string>
+    <string name="asset_sprite_shop_btn_green" translatable="false">shop_button3.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 5. RANK TAB SPRITES (Bg_Rank / RankPanel / RankItem)               -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_rank_switch_outer" translatable="false">rank_buttonbg.png</string>
+    <string name="asset_sprite_rank_switch_inner" translatable="false">rank_buttonbg2.png</string>
+    <string name="asset_sprite_rank_switch_track" translatable="false">rank_button1.png</string>
+    <string name="asset_sprite_rank_switch_active" translatable="false">rank_button2.png</string>
+    <string name="asset_sprite_rank_switch_divider" translatable="false">rank_buttontiao.png</string>
+    <string name="asset_sprite_rank_row_normal" translatable="false">rank_mainbg1.png</string>
+    <string name="asset_sprite_rank_row_normal_lvl" translatable="false">rank_mainbg1_2.png</string>
+    <string name="asset_sprite_rank_row_owner" translatable="false">rank_mainbg2.png</string>
+    <string name="asset_sprite_rank_row_owner_lvl" translatable="false">rank_mainbg2_2.png</string>
+    <string name="asset_sprite_rank_jump_pill" translatable="false">Rank_Tapbg.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 6. JOURNEY TAB SPRITES (Bg_Journey / JourneyUI)                    -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_journey_top_decor" translatable="false">journey_tpzhuangshi.png</string>
+    <string name="asset_sprite_journey_door_frame" translatable="false">door.png</string>
+    <string name="asset_sprite_journey_big_frame" translatable="false">journey_bigbg.png</string>
+    <string name="asset_sprite_journey_big_banner" translatable="false">journey_bigbg2.png</string>
+    <string name="asset_sprite_journey_prop_done" translatable="false">journey_smallbg1.png</string>
+    <string name="asset_sprite_journey_prop_locked" translatable="false">journey_smallbg2.png</string>
+    <string name="asset_sprite_journey_check" translatable="false">journey_jinduover.png</string>
+    <string name="asset_sprite_journey_jump_pill" translatable="false">journey_tiaozhuanbg.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 7. CARD COLLECTION SPRITES (Bg_Card / CardPanel / CardThemeUI)     -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_card_title_ribbon" translatable="false">card_biaotibg.png</string>
+    <string name="asset_sprite_card_reward_banner" translatable="false">card_rewardbg.png</string>
+    <string name="asset_sprite_card_reward_slot" translatable="false">card_rewardbg2.png</string>
+    <string name="asset_sprite_card_torch" translatable="false">card_zhuhuo.png</string>
+    <string name="asset_sprite_card_dust_btn" translatable="false">card_fenchengrukou.png</string>
+    <string name="asset_sprite_card_theme_crest" translatable="false">card_theme1_2.png</string>
+    <string name="asset_sprite_card_theme_ribbon" translatable="false">card_theme1bg.png</string>
+    <string name="asset_sprite_card_item_front" translatable="false">card_kamian1.png</string>
+    <string name="asset_sprite_card_item_back" translatable="false">card_kabei.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 8. GAMEPLAY, BOTTLE & BOOSTER SPRITES (GameUI / Pipe)              -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_game_level_pill" translatable="false">tongyong_levelbg.png</string>
+    <string name="asset_sprite_bottle_body" translatable="false">shuiping_1.png</string>
+    <string name="asset_sprite_bottle_mask" translatable="false">shuiping_1_mask.png</string>
+    <string name="asset_sprite_bottle_cork" translatable="false">huasheng_1.png</string>
+    <string name="asset_sprite_booster_base" translatable="false">mainbutton5bg.png</string>
+    <string name="asset_sprite_booster_face" translatable="false">mainbutton5.png</string>
+    <string name="asset_sprite_booster_undo" translatable="false">icon_PropRollback.png</string>
+    <string name="asset_sprite_booster_hint" translatable="false">icon_PropFaucet.png</string>
+    <string name="asset_sprite_booster_add" translatable="false">icon_PropAddBottle.png</string>
+
+    <!-- ================================================================== -->
+    <!-- 9. COMMON POPUP & VICTORY SPRITES (SettingUI / GameresultUI)       -->
+    <!-- ================================================================== -->
+    <string name="asset_sprite_popup_outer_frame" translatable="false">tongyongbg1.png</string>
+    <string name="asset_sprite_popup_header_ribbon" translatable="false">tongyongbg1biatoubg.png</string>
+    <string name="asset_sprite_popup_inner_board" translatable="false">tongyongbg3.png</string>
+    <string name="asset_sprite_popup_sub_card" translatable="false">tongyongbg3_2.png</string>
+    <string name="asset_sprite_popup_close_btn" translatable="false">closebutton.png</string>
+    <string name="asset_sprite_victory_banner" translatable="false">gameresult_biaoti1.png</string>
+    <string name="asset_sprite_victory_rays" translatable="false">gameresult_guang.png</string>
+    <string name="asset_sprite_victory_box_frame" translatable="false">gameresult_baoxiangbg.png</string>
+    <string name="asset_sprite_victory_box_inner" translatable="false">gameresult_baoxiangbg2.png</string>
+    <string name="asset_sprite_victory_btn_green" translatable="false">mainbutton3.png</string>
+</resources>

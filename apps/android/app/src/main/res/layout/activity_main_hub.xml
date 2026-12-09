@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: UGUIPanel_Main -> Bg_Home + UGUIPanel_Navigation
+    Reference Canvas: 1080 x 1920 Portrait
+    All colors, dimensions, strings, and sprite asset tags use standard Android XML resources.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_main_hub"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_home_bg">
+
+    <!-- 1. Top Header Bar (home_topbg.png : 1080 x 224) -->
+    <FrameLayout
+        android:id="@+id/top_hud_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hud_top_bar_height"
+        android:layout_gravity="top"
+        android:tag="@string/asset_sprite_top_bar_bg">
+
+        <ImageView
+            android:id="@+id/btn_profile_avatar"
+            android:layout_width="@dimen/hud_icon_button_size"
+            android:layout_height="@dimen/hud_icon_button_size"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="14dp"
+            android:contentDescription="@string/tab_home"
+            android:tag="@string/asset_sprite_avatar_default" />
+
+        <LinearLayout
+            android:id="@+id/pill_coin_balance"
+            android:layout_width="@dimen/hud_coin_pill_width"
+            android:layout_height="@dimen/hud_coin_pill_height"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="76dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:tag="@string/asset_sprite_coin_pill_bg">
+
+            <TextView
+                android:id="@+id/txt_coin_value"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="1,250"
+                android:textColor="@color/ui_text_white"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/pill_life_status"
+            android:layout_width="@dimen/hud_coin_pill_width"
+            android:layout_height="@dimen/hud_coin_pill_height"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="76dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:tag="@string/asset_sprite_coin_pill_bg">
+
+            <TextView
+                android:id="@+id/txt_life_value"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="5/5"
+                android:textColor="@color/ui_text_white"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btn_settings_open"
+            android:layout_width="@dimen/hud_icon_button_size"
+            android:layout_height="@dimen/hud_icon_button_size"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="14dp"
+            android:contentDescription="@string/popup_settings_title"
+            android:tag="@string/asset_sprite_hud_btn_bg" />
+    </FrameLayout>
+
+    <!-- 2. Win Streak Banner (liansheng_mainbg.png : 950 x 183) -->
+    <FrameLayout
+        android:id="@+id/banner_win_streak"
+        android:layout_width="@dimen/home_winstreak_bar_width"
+        android:layout_height="@dimen/home_winstreak_bar_height"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="96dp"
+        android:tag="@string/asset_sprite_winstreak_bg">
+
+        <TextView
+            android:id="@+id/txt_winstreak_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="0/3"
+            android:textColor="@color/ui_text_white"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- 3. Center Logo (Logo.png : 656 x 568) -->
+    <ImageView
+        android:id="@+id/img_home_logo"
+        android:layout_width="230dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="40dp"
+        android:contentDescription="@string/app_name"
+        android:tag="@string/asset_sprite_home_logo" />
+
+    <!-- 4. Play Level Button (mainbutton1bg.png + mainbutton1.png : 496 x 273) -->
+    <FrameLayout
+        android:id="@+id/btn_play_current_level"
+        android:layout_width="@dimen/home_play_btn_width"
+        android:layout_height="@dimen/home_play_btn_height"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="116dp"
+        android:tag="@string/asset_sprite_play_btn_frame">
+
+        <TextView
+            android:id="@+id/txt_play_level_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/home_play_level_format"
+            android:textColor="@color/ui_text_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- 5. Bottom Navigation Bar (home_mainbg2.png + home_selectbg.png : 1080 x 205) -->
+    <LinearLayout
+        android:id="@+id/bottom_navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_bar_height"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:tag="@string/asset_sprite_nav_bar_bg"
+        android:weightSum="5">
+
+        <TextView
+            android:id="@+id/nav_tab_shop"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:paddingBottom="6dp"
+            android:tag="@string/asset_sprite_nav_icon_shop"
+            android:text="@string/tab_shop"
+            android:textColor="@color/ui_text_white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nav_tab_rank"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:paddingBottom="6dp"
+            android:tag="@string/asset_sprite_nav_icon_rank"
+            android:text="@string/tab_rank"
+            android:textColor="@color/ui_text_white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nav_tab_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:paddingBottom="6dp"
+            android:tag="@string/asset_sprite_nav_icon_home"
+            android:text="@string/tab_home"
+            android:textColor="@color/ui_text_gold"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nav_tab_journey"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:paddingBottom="6dp"
+            android:tag="@string/asset_sprite_nav_icon_journey"
+            android:text="@string/tab_journey"
+            android:textColor="@color/ui_text_white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nav_tab_card"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:paddingBottom="6dp"
+            android:tag="@string/asset_sprite_nav_icon_card"
+            android:text="@string/tab_card"
+            android:textColor="@color/ui_text_white"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

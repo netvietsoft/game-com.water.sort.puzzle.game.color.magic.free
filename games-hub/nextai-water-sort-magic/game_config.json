@@ -1,0 +1,19 @@
+{
+  "gameId": "nextai-water-sort-magic",
+  "title": "NextAI Water Sort: Color Magic",
+  "packageName": "com.nextai.global.watersort",
+  "version": "2.1.2",
+  "defaultMode": "NORMAL_CAMPAIGN",
+  "supportedModes": [
+    "NORMAL_CAMPAIGN",
+    "DAILY_CHALLENGE",
+    "SPECIAL_GOLD",
+    "SPECIAL_LIMITED_TIME",
+    "SPECIAL_BIG_PIPE",
+    "MECHANIC_MARK_HIDDEN",
+    "MECHANIC_CURTAIN_CLOTH",
+    "MECHANIC_LINKED_SCROLL",
+    "META_JOURNEY_CARD",
+    "LIVEOPS_TOWER_RANK"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.1.2",
+  "design_id": "DESIGN-001",
+  "task_id": "TASK-002",
+  "feature_id": "FEAT-10-GAME-MODES",
+  "owner": "agent-11-designer",
+  "status": "approved",
+  "ui_impact": true,
+  "design_impact": "HIGH",
+  "targets": ["android-mobile", "web-desktop", "web-mobile"],
+  "inputs": {
+    "references": [
+      "SOURCE/Redesign/design_tokens.json",
+      "SOURCE/Redesign/UI_Screen_Specs.md",
+      "SOURCE/Redesign/index.html"
+    ],
+    "design_system": "Docs/Design/DESIGN_SYSTEM.md"
+  },
+  "artifacts": {
+    "prototype": "apps/web/index.html",
+    "tokens": "design/approved/design_tokens.json"
+  },
+  "approval": {
+    "required": true,
+    "decision": "APPROVED",
+    "approved_by": "Chairman Tony (/Goal Directive)",
+    "approved_at": "2026-10-27T10:55:49+07:00"
+  },
+  "implementation": {
+    "allowed": true,
+    "owner": "agent-3-frontend"
+  }
+}

@@ -1,0 +1,100 @@
+openapi: 3.0.3
+info:
+  title: NextAI Water Sort Magic Internal Backend & OLAP API
+  version: 2.1.2
+  description: |
+    Canonical OpenAPI 3.0 specification replacing all external endpoints of the original APK
+    (`gameconfig.ivymobile.com`, `43.130.59.186:8888`, `ev.ivymobile.com`, `api.adsurge.com`, `amazonaws.com`).
+servers:
+  - url: http://localhost:4580
+    description: Local Dynamic Port Server (1000..10000)
+paths:
+  /api/v1/health:
+    get:
+      summary: Check server health, active port, and DB status
+      responses:
+        '200':
+          description: Healthy status
+  /api/v1/distribution/remote_config/edata:
+    post:
+      summary: Fetch NextAI sanitized remote config (Test Ad Units, 13 IAP SKUs, UAC LTV triggers)
+      responses:
+        '200':
+          description: Remote configuration payload
+  /api/v1/distribution/ab_config/edata:
+    post:
+      summary: Fetch 34 A/B testing experiment cohorts (A1001..A1036)
+      responses:
+        '200':
+          description: A/B test matrix payload
+  /api/v1/distribution/user/info:
+    post:
+      summary: Register or sync player profile, level progress, coins, and props
+      responses:
+        '200':
+          description: Synchronized player profile
+  /api/v1/modes:
+    get:
+      summary: List all 10 game modes and metadata
+      responses:
+        '200':
+          description: Array of 10 game modes
+  /api/v1/levels/{mode}/{levelId}:
+    get:
+      summary: Fetch level topology and built-in BFS optimal solution
+      parameters:
+        - name: mode
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: levelId
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Level configuration and BFS solution
+  /api/v1/iap/catalog:
+    get:
+      summary: List all 13 NextAI IAP bundles ($0.99 to $79.99)
+      responses:
+        '200':
+          description: Array of 13 IAP products
+  /api/v1/iap/verify:
+    post:
+      summary: Idempotent purchase verification and reward granting
+      responses:
+        '200':
+          description: Verification result and updated player wallet
+  /api/v1/leaderboard:
+    get:
+      summary: Weekly leaderboard with simulated AI Bots (Lazy, Common, Craze)
+      responses:
+        '200':
+          description: Ranked leaderboard list
+  /api/v1/telemetry/event:
+    post:
+      summary: Ingest gameplay and ad revenue telemetry events
+      responses:
+        '200':
+          description: Event recorded
+  /api/v1/uac/top_user_advalue:
+    post:
+      summary: Evaluate player LTV cohort segment
+      responses:
+        '200':
+          description: LTV evaluation result
+  /api/v1/ads/bid:
+    post:
+      summary: Internal Test Ad Mediation programmatic bid response
+      responses:
+        '200':
+          description: Google Official Test Ad Unit bid response
+  /api/v1/olap/summary:
+    get:
+      summary: Relational & OLAP analytical metrics (Cohort LTV, Mode Popularity, Economy Health)
+      responses:
+        '200':
+          description: OLAP summary report

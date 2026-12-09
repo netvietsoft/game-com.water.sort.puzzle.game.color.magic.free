@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gameTitle": "NextAI Water Sort Magic",
+    "packageName": "com.nextai.global.watersort",
+    "version": "v2.1.2 (Code 24)",
+    "publisher": "NextAI Global / NextAI Solution",
+    "designId": "DESIGN-001",
+    "status": "APPROVED_FROZEN"
+  },
+  "colors": {
+    "surfaces": {
+      "bgPrimary": "#0F172A",
+      "bgSecondary": "#1E293B",
+      "glassPanel": "rgba(30, 41, 59, 0.78)",
+      "tubeGlassStroke": "rgba(255, 255, 255, 0.55)",
+      "tubeGlassHighlight": "rgba(255, 255, 255, 0.22)"
+    },
+    "accents": {
+      "primary": "#38BDF8",
+      "secondary": "#F59E0B",
+      "goldCoin": "#FBBF24",
+      "mysteryLayer": "#1E293B"
+    },
+    "liquids": [
+      { "id": 1, "name": "crimson_ruby", "hex": "#DA2F3D", "light": "#DD4451", "nutHex": "#CE2232", "symbol": "♦", "label": "Đỏ Ruby" },
+      { "id": 2, "name": "amber_gold", "hex": "#FEAC1B", "light": "#FFC050", "nutHex": "#F1C100", "symbol": "★", "label": "Vàng Hổ Phách" },
+      { "id": 3, "name": "azure_sky", "hex": "#129AD5", "light": "#32BBF5", "nutHex": "#009FF1", "symbol": "●", "label": "Xanh Lam Ngọc" },
+      { "id": 4, "name": "lime_emerald", "hex": "#7AA100", "light": "#99C218", "nutHex": "#148025", "symbol": "▲", "label": "Xanh Lục Bảo" },
+      { "id": 5, "name": "amethyst_violet", "hex": "#A120EE", "light": "#BE4CFF", "nutHex": "#D138D7", "symbol": "■", "label": "Tím Thạch Anh" },
+      { "id": 6, "name": "cobalt_royal", "hex": "#2A59E1", "light": "#4370F5", "nutHex": "#3E3EDE", "symbol": "✦", "label": "Xanh Hoàng Gia" },
+      { "id": 7, "name": "sakura_pink", "hex": "#FF78DE", "light": "#FFA0E8", "nutHex": "#FC6593", "symbol": "♥", "label": "Hồng Anh Đào" },
+      { "id": 8, "name": "tangerine_flame", "hex": "#EC6914", "light": "#FE8435", "nutHex": "#EC6226", "symbol": "☀", "label": "Cam Rực Lửa" },
+      { "id": 9, "name": "deep_forest", "hex": "#00683B", "light": "#007B57", "nutHex": "#00CAAB", "symbol": "♣", "label": "Xanh Rừng Sâu" },
+      { "id": 10, "name": "peach_nectar", "hex": "#FABC9B", "light": "#FFCFB4", "nutHex": "#BCB6D4", "symbol": "⬢", "label": "Cam Đào Nhạt" },
+      { "id": 11, "name": "lavender_mist", "hex": "#C48DEE", "light": "#D8A6FF", "nutHex": "#82CC2B", "symbol": "✿", "label": "Tím Oải Hương" },
+      { "id": 12, "name": "plum_magenta", "hex": "#7D1B72", "light": "#A31E99", "nutHex": "#9D5836", "symbol": "▼", "label": "Tím Mận Chín" },
+      { "id": 13, "name": "cocoa_bronze", "hex": "#AB6048", "light": "#C97A60", "nutHex": "#312F3E", "symbol": "◈", "label": "Nâu Đồng Cổ" }
+    ]
+  },
+  "tubePhysicsAndGeometry": {
+    "standardCapacity": 4,
+    "bigPipeCapacity": 8,
+    "bigBottleFormalCapacity": 36,
+    "pourSingleAngleDeg": 10,
+    "prepareRotateAngleDeg": 63,
+    "liftOffsetY": -36,
+    "pourDurationMs": 420,
+    "pixelAccOut": 4.5,
+    "pixelAccIn": 4
+  }
+}

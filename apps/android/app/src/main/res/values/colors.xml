@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================== -->
+    <!-- 1. CORE THEME & SURFACE PALETTE (Original Unity UI Theme)          -->
+    <!-- ================================================================== -->
+    <color name="bg_primary">#1E1B4B</color>
+    <color name="bg_secondary">#312E81</color>
+    <color name="accent_primary">#38BDF8</color>
+    <color name="accent_secondary">#F59E0B</color>
+    <color name="scrim_modal_overlay">#B8090D16</color>
+    <color name="scrim_victory_overlay">#CC090D16</color>
+
+    <!-- ================================================================== -->
+    <!-- 2. ORIGINAL UNITY 13 LIQUID BASE COLORS (Game Color IDs 1..13)     -->
+    <!-- ================================================================== -->
+    <color name="liquid_1_crimson_ruby">#DA2F3D</color>
+    <color name="liquid_2_amber_gold">#FEAC1B</color>
+    <color name="liquid_3_azure_sky">#129AD5</color>
+    <color name="liquid_4_lime_emerald">#7AA100</color>
+    <color name="liquid_5_amethyst_violet">#A120EE</color>
+    <color name="liquid_6_cobalt_royal">#2A59E1</color>
+    <color name="liquid_7_sakura_pink">#FF78DE</color>
+    <color name="liquid_8_tangerine_flame">#EC6914</color>
+    <color name="liquid_9_deep_forest">#00683B</color>
+    <color name="liquid_10_peach_nectar">#FABC9B</color>
+    <color name="liquid_11_lavender_mist">#C48DEE</color>
+    <color name="liquid_12_plum_magenta">#7D1B72</color>
+    <color name="liquid_13_cocoa_bronze">#AB6048</color>
+
+    <!-- ================================================================== -->
+    <!-- 3. ORIGINAL UNITY 13 LIQUID MENISCUS / TOP SURFACE HIGHLIGHT       -->
+    <!-- ================================================================== -->
+    <color name="liquid_light_1_crimson_ruby">#EC414E</color>
+    <color name="liquid_light_2_amber_gold">#FEC02D</color>
+    <color name="liquid_light_3_azure_sky">#23ACE7</color>
+    <color name="liquid_light_4_lime_emerald">#90B910</color>
+    <color name="liquid_light_5_amethyst_violet">#B634FF</color>
+    <color name="liquid_light_6_cobalt_royal">#3A6BF8</color>
+    <color name="liquid_light_7_sakura_pink">#FF8AED</color>
+    <color name="liquid_light_8_tangerine_flame">#FE7B22</color>
+    <color name="liquid_light_9_deep_forest">#0B8550</color>
+    <color name="liquid_light_10_peach_nectar">#FCD0B2</color>
+    <color name="liquid_light_11_lavender_mist">#D79FFF</color>
+    <color name="liquid_light_12_plum_magenta">#9A308E</color>
+    <color name="liquid_light_13_cocoa_bronze">#BC7159</color>
+
+    <!-- ================================================================== -->
+    <!-- 4. ORIGINAL UNITY 13 BOTTLE CORK / CAP TINT COLORS                 -->
+    <!-- ================================================================== -->
+    <color name="liquid_cork_1_crimson_ruby">#F54D5A</color>
+    <color name="liquid_cork_2_amber_gold">#FFCA3A</color>
+    <color name="liquid_cork_3_azure_sky">#2FBDF7</color>
+    <color name="liquid_cork_4_lime_emerald">#9BC516</color>
+    <color name="liquid_cork_5_amethyst_violet">#C44DFF</color>
+    <color name="liquid_cork_6_cobalt_royal">#4D7CFF</color>
+    <color name="liquid_cork_7_sakura_pink">#FF99F0</color>
+    <color name="liquid_cork_8_tangerine_flame">#FF8A38</color>
+    <color name="liquid_cork_9_deep_forest">#14965E</color>
+    <color name="liquid_cork_10_peach_nectar">#FFE0C8</color>
+    <color name="liquid_cork_11_lavender_mist">#E2B3FF</color>
+    <color name="liquid_cork_12_plum_magenta">#AD3FA0</color>
+    <color name="liquid_cork_13_cocoa_bronze">#CC8068</color>
+
+    <!-- ================================================================== -->
+    <!-- 5. UI TYPOGRAPHY FILL & OUTLINE STROKE COLORS (100% High Contrast) -->
+    <!-- ================================================================== -->
+    <color name="ui_text_white">#FFFFFF</color>
+    <color name="ui_text_gold">#FFF380</color>
+    <color name="ui_text_amber">#FDE047</color>
+    <color name="ui_text_cream">#FFFBEB</color>
+    <color name="ui_text_brown_dark">#4A2511</color>
+    <color name="ui_text_brown_medium">#6B3410</color>
+    <color name="ui_text_purple_dark">#2E1065</color>
+    <color name="ui_text_green_dark">#064E3B</color>
+
+    <!-- Heavy 3D Outlines for OutlinedGameText -->
+    <color name="ui_stroke_brown_heavy">#3B1606</color>
+    <color name="ui_stroke_purple_heavy">#240B57</color>
+    <color name="ui_stroke_green_heavy">#0F4C1E</color>
+    <color name="ui_stroke_blue_heavy">#102A6B</color>
+    <color name="ui_stroke_crimson_heavy">#5C111B</color>
+    <color name="ui_stroke_navy_heavy">#0F172A</color>
+
+    <!-- ================================================================== -->
+    <!-- 6. PANEL, PARCHMENT & BADGE ACCENT COLORS                          -->
+    <!-- ================================================================== -->
+    <color name="panel_parchment_light">#FFFDF7</color>
+    <color name="panel_parchment_warm">#FDE8C8</color>
+    <color name="panel_parchment_border">#C27838</color>
+    <color name="panel_purple_header">#4C1D95</color>
+    <color name="panel_royal_blue">#1E3A8A</color>
+    <color name="badge_red_dot">#EF4444</color>
+    <color name="progress_fill_green">#22C55E</color>
+    <color name="progress_fill_gold">#F59E0B</color>
+</resources>

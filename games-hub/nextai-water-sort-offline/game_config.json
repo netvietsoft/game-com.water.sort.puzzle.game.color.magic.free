@@ -1,0 +1,13 @@
+{
+  "gameId": "nextai-water-sort-offline",
+  "title": "NextAI Water Sort: Offline Zen Puzzle",
+  "packageName": "com.nextai.technology.watersort.offline",
+  "version": "2.1.2",
+  "defaultMode": "ZEN_CLASSIC",
+  "supportedModes": [
+    "ZEN_CLASSIC",
+    "HIGH_CONTRAST_COLORBLIND",
+    "MYSTERY_CHALLENGE",
+    "TALL_TUBE_MASTER"
+  ]
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: GameUI + Pipe (160 x 538) + Bottom Boosters
+    Uses gamebg.png, button1.png, icon_back.png, icon_restart2.png, tongyong_levelbg.png,
+    shuiping_1.png, shuiping_1_mask.png, huasheng_1.png, mainbutton5bg.png, mainbutton5.png
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_gameplay_water_sort"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_game_bg">
+
+    <!-- Top Gameplay HUD -->
+    <FrameLayout
+        android:id="@+id/game_top_hud"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hud_top_bar_height"
+        android:layout_gravity="top"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp">
+
+        <ImageView
+            android:id="@+id/btn_game_back"
+            android:layout_width="@dimen/hud_icon_button_size"
+            android:layout_height="@dimen/hud_icon_button_size"
+            android:layout_gravity="start|center_vertical"
+            android:contentDescription="@string/tab_home"
+            android:tag="@string/asset_sprite_icon_back" />
+
+        <FrameLayout
+            android:id="@+id/pill_game_level_title"
+            android:layout_width="136dp"
+            android:layout_height="44dp"
+            android:layout_gravity="center"
+            android:tag="@string/asset_sprite_game_level_pill">
+
+            <TextView
+                android:id="@+id/txt_game_level_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/game_level_format"
+                android:textColor="@color/ui_text_white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/btn_game_restart"
+            android:layout_width="@dimen/hud_icon_button_size"
+            android:layout_height="@dimen/hud_icon_button_size"
+            android:layout_gravity="end|center_vertical"
+            android:contentDescription="@string/popup_settings_restart"
+            android:tag="@string/asset_sprite_icon_restart" />
+    </FrameLayout>
+
+    <!-- Center Bottle Grid Container -->
+    <FrameLayout
+        android:id="@+id/bottle_grid_stage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="96dp"
+        android:layout_marginBottom="116dp"
+        android:tag="@string/asset_sprite_bottle_body" />
+
+    <!-- Bottom Booster Dock (PropRollback, PropTap, PropAddBottle) -->
+    <LinearLayout
+        android:id="@+id/bottom_booster_dock"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:layout_gravity="bottom"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:tag="@string/asset_sprite_booster_base" />
+</FrameLayout>

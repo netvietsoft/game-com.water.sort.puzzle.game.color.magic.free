@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NextAI Water Sort Magic</string>
+    <string name="nextai_app_id">NEXTAI_WS_2026_001</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_shop">Shop</string>
+    <string name="tab_rank">Rank</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_journey">Journey</string>
+    <string name="tab_card">Card</string>
+
+    <!-- Home Tab Labels -->
+    <string name="home_winstreak_title">Win Streak</string>
+    <string name="home_event_task">Task</string>
+    <string name="home_event_gift">Gift</string>
+    <string name="home_event_timed">Timed</string>
+    <string name="home_event_daily">Daily</string>
+    <string name="home_event_tree">Tree</string>
+    <string name="home_play_level_format">Level %1$d</string>
+
+    <!-- Shop Tab Labels -->
+    <string name="shop_title">Shop</string>
+    <string name="shop_bundle_no_ads_title">No Ads Bundle</string>
+    <string name="shop_bundle_super_title">Super Value Pack</string>
+    <string name="shop_bundle_mega_title">Mega Treasure Pack</string>
+    <string name="shop_watch_ad_free">FREE</string>
+    <string name="shop_more_offers">More Offers</string>
+
+    <!-- Rank Tab Labels -->
+    <string name="rank_title">Leaderboard</string>
+    <string name="rank_tab_area">Area</string>
+    <string name="rank_tab_world">World</string>
+    <string name="rank_player_you">You</string>
+
+    <!-- Journey Tab Labels -->
+    <string name="journey_title">Journey</string>
+    <string name="journey_unlocked">Unlocked</string>
+
+    <!-- Card Collection Tab Labels -->
+    <string name="card_title">Card Collection</string>
+    <string name="card_season_subtitle">Collect all 9 sets to win the Grand Chest!</string>
+    <string name="card_grand_prize">GRAND PRIZE</string>
+
+    <!-- Gameplay & Victory Labels -->
+    <string name="game_level_format">Level %1$d</string>
+    <string name="game_tutorial_tap_pour">Tap to Pour Water!</string>
+    <string name="victory_continue">Continue</string>
+    <string name="victory_home">Home</string>
+
+    <!-- Settings & Event Popup Titles -->
+    <string name="popup_settings_title">Settings</string>
+    <string name="popup_settings_music">Music</string>
+    <string name="popup_settings_sound">Sound FX</string>
+    <string name="popup_settings_vibration">Vibration</string>
+    <string name="popup_settings_colorblind">Color Symbols</string>
+    <string name="popup_settings_home">Home</string>
+    <string name="popup_settings_restart">Restart</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: Bg_Rank / RankPanel / RankItem
+    Uses rank_buttonbg.png, rank_buttonbg2.png, rank_button1.png, rank_button2.png,
+    rank_mainbg1.png + rank_mainbg1_2.png (Other rows), rank_mainbg2.png + rank_mainbg2_2.png (Owner row)
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_tab_rank"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_rank_bg">
+
+    <!-- Top Area / World Switcher (rank_buttonbg.png : 1040 x 207) -->
+    <FrameLayout
+        android:id="@+id/rank_area_world_switcher"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/rank_switcher_height"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="82dp"
+        android:layout_marginEnd="8dp"
+        android:tag="@string/asset_sprite_rank_switch_outer" />
+
+    <!-- Owner Sticky Rank Row (rank_mainbg2.png : 1040 x 190) -->
+    <FrameLayout
+        android:id="@+id/rank_owner_row"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/rank_item_row_height"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="82dp"
+        android:tag="@string/asset_sprite_rank_row_owner" />
+</FrameLayout>

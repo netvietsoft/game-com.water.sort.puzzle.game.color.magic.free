@@ -1,0 +1,15 @@
+{
+  "gameId": "nextai-water-sort-master",
+  "title": "NextAI Water Sort Master: Color Match",
+  "packageName": "com.nextai.solution.watersort.master",
+  "version": "2.1.2",
+  "defaultMode": "BIG_BOTTLE_PIXEL_FILL",
+  "supportedModes": [
+    "BIG_BOTTLE_PIXEL_FILL",
+    "DELIVER_ORDER_QUEUE",
+    "BOTANICAL_GARDEN_META",
+    "SAND_POUR_SHADER",
+    "DAILY_CHALLENGE",
+    "NORMAL_CAMPAIGN"
+  ]
+}

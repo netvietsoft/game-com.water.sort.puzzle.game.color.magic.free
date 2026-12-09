@@ -1,0 +1,16 @@
+{
+  "name": "@nextai.global/watersort-backend",
+  "version": "2.1.2",
+  "description": "NextAI Water Sort Magic Internal Backend, CMS, BFS Solver & Relational/OLAP Server",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/compile-ts.cjs",
+    "typecheck": "node scripts/compile-ts.cjs --noEmit",
+    "start": "node dist/server.js",
+    "test": "node dist/tests/backend.test.js"
+  },
+  "engineStrict": true,
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

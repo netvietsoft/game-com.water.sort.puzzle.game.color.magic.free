@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: GameresultUI & SettingUI / Event Popups
+    Uses tongyongbg1.png, tongyongbg1biatoubg.png, tongyongbg3.png, tongyongbg3_2.png,
+    gameresult_biaoti1.png, gameresult_guang.png, gameresult_baoxiangbg.png, mainbutton3.png
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_dialog_popup_modal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/scrim_modal_overlay">
+
+    <FrameLayout
+        android:id="@+id/popup_outer_frame"
+        android:layout_width="@dimen/popup_frame_width"
+        android:layout_height="@dimen/popup_frame_height"
+        android:layout_gravity="center"
+        android:tag="@string/asset_sprite_popup_outer_frame">
+
+        <ImageView
+            android:id="@+id/popup_header_ribbon"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/popup_header_ribbon_height"
+            android:layout_gravity="top|center_horizontal"
+            android:contentDescription="@string/popup_settings_title"
+            android:tag="@string/asset_sprite_popup_header_ribbon" />
+
+        <FrameLayout
+            android:id="@+id/popup_inner_parchment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="64dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="20dp"
+            android:tag="@string/asset_sprite_popup_inner_board" />
+    </FrameLayout>
+</FrameLayout>

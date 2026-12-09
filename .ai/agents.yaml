@@ -1,0 +1,118 @@
+schema_version: "2.1.2"
+
+agents:
+  orchestrator:
+    id: agent-0
+    name: CEO - ORCHESTRATOR
+    role: coordinator
+    can_code: false
+
+  architect:
+    id: agent-1
+    name: ARCHITECT
+    role: architecture
+    can_code: false
+    writable:
+      - Docs/**
+      - .ai/**
+
+  backend:
+    id: agent-2
+    name: BACKEND
+    role: backend
+    writable:
+      - Backend/**
+
+  frontend:
+    id: agent-3
+    name: FRONTEND
+    role: frontend
+    writable:
+      - apps/android/**
+      - apps/web/**
+      - games-hub/**
+
+  integration-api:
+    id: agent-4
+    name: INTEGRATION/API
+    role: integration
+    writable:
+      - Backend/src/**
+      - apps/android/app/src/main/java/com/nextai/global/watersort/data/**
+
+  payment:
+    id: agent-5
+    name: PAYMENT
+    role: payment
+    writable:
+      - Backend/src/**
+      - apps/android/app/src/main/java/com/nextai/global/watersort/domain/**
+
+  tester:
+    id: agent-6
+    name: TESTER
+    role: testing
+    writable:
+      - tests/**
+      - apps/android/app/src/test/**
+      - .ai/bugs/**
+    forbidden:
+      - apps/android/app/src/main/**
+      - Backend/src/**
+
+  fixer:
+    id: agent-7
+    name: FIXER
+    role: bugfix
+    writable:
+      - apps/**
+      - Backend/**
+
+  reviewer:
+    id: agent-8
+    name: REVIEWER
+    role: review
+    can_code: false
+
+  security:
+    id: agent-9
+    name: SECURITY
+    role: security
+    can_code: false
+
+  devops:
+    id: agent-10
+    name: DEVOPS
+    role: devops
+    writable:
+      - scripts/**
+      - infra/**
+
+  designer:
+    id: agent-11
+    name: DESIGNER
+    role: design
+    can_code: false
+    can_create_prototype: true
+    writable:
+      - design/**
+      - .ai/design/**
+      - Docs/Design/**
+
+  documentation:
+    id: agent-12
+    name: DOCUMENTATION
+    role: documentation
+    writable:
+      - Docs/**
+      - README.md
+      - PROJECT_ERROR.md
+      - ACQUIREMENTS.md
+      - UPDATETODOS.md
+      - Tasksrequiring.md
+
+  adversary-auditor:
+    id: agent-13
+    name: ADVERSARY AUDITOR
+    role: red-team-critic
+    can_code: false

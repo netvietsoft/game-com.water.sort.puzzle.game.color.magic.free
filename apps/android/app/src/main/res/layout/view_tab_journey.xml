@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: Bg_Journey / JourneyUI / JourneyBgItem / JourneyPropItem
+    Uses journeybg2.png, door.png, journey_theme1..11.png, journey_smallbg1..2.png, journey_bigbg2.png
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_tab_journey"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_journey_bg2">
+
+    <ImageView
+        android:id="@+id/img_journey_top_decor"
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:layout_marginTop="76dp"
+        android:contentDescription="@string/journey_title"
+        android:tag="@string/asset_sprite_journey_top_decor" />
+</FrameLayout>

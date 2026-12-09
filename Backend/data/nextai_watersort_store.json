@@ -1,0 +1,931 @@
+{
+  "schemaVersion": "2.1.2",
+  "updatedAt": "2026-10-27T04:16:02.339Z",
+  "adConfig": {
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921",
+    "testModeForced": true,
+    "mediationProvider": "NextAI Internal Test Mediation",
+    "interstitialCooldownStagesSeconds": {
+      "day1_to_6": 180,
+      "day7_to_14": 120,
+      "day15_to_30": 80,
+      "day31_to_90": 60,
+      "day91_plus": 50
+    }
+  },
+  "liquidColors": [
+    {
+      "id": 1,
+      "name": "crimson_ruby",
+      "hex": "#DA2F3D",
+      "light": "#DD4451",
+      "nutHex": "#CE2232",
+      "symbol": "♦",
+      "label": "Đỏ Ruby"
+    },
+    {
+      "id": 2,
+      "name": "amber_gold",
+      "hex": "#FEAC1B",
+      "light": "#FFC050",
+      "nutHex": "#F1C100",
+      "symbol": "★",
+      "label": "Vàng Hổ Phách"
+    },
+    {
+      "id": 3,
+      "name": "azure_sky",
+      "hex": "#129AD5",
+      "light": "#32BBF5",
+      "nutHex": "#009FF1",
+      "symbol": "●",
+      "label": "Xanh Lam Ngọc"
+    },
+    {
+      "id": 4,
+      "name": "lime_emerald",
+      "hex": "#7AA100",
+      "light": "#99C218",
+      "nutHex": "#148025",
+      "symbol": "▲",
+      "label": "Xanh Lục Bảo"
+    },
+    {
+      "id": 5,
+      "name": "amethyst_violet",
+      "hex": "#A120EE",
+      "light": "#BE4CFF",
+      "nutHex": "#D138D7",
+      "symbol": "■",
+      "label": "Tím Thạch Anh"
+    },
+    {
+      "id": 6,
+      "name": "cobalt_royal",
+      "hex": "#2A59E1",
+      "light": "#4370F5",
+      "nutHex": "#3E3EDE",
+      "symbol": "✦",
+      "label": "Xanh Hoàng Gia"
+    },
+    {
+      "id": 7,
+      "name": "sakura_pink",
+      "hex": "#FF78DE",
+      "light": "#FFA0E8",
+      "nutHex": "#FC6593",
+      "symbol": "♥",
+      "label": "Hồng Anh Đào"
+    },
+    {
+      "id": 8,
+      "name": "tangerine_flame",
+      "hex": "#EC6914",
+      "light": "#FE8435",
+      "nutHex": "#EC6226",
+      "symbol": "☀",
+      "label": "Cam Rực Lửa"
+    },
+    {
+      "id": 9,
+      "name": "deep_forest",
+      "hex": "#00683B",
+      "light": "#007B57",
+      "nutHex": "#00CAAB",
+      "symbol": "♣",
+      "label": "Xanh Rừng Sâu"
+    },
+    {
+      "id": 10,
+      "name": "peach_nectar",
+      "hex": "#FABC9B",
+      "light": "#FFCFB4",
+      "nutHex": "#BCB6D4",
+      "symbol": "⬢",
+      "label": "Cam Đào Nhạt"
+    },
+    {
+      "id": 11,
+      "name": "lavender_mist",
+      "hex": "#C48DEE",
+      "light": "#D8A6FF",
+      "nutHex": "#82CC2B",
+      "symbol": "✿",
+      "label": "Tím Oải Hương"
+    },
+    {
+      "id": 12,
+      "name": "plum_magenta",
+      "hex": "#7D1B72",
+      "light": "#A31E99",
+      "nutHex": "#9D5836",
+      "symbol": "▼",
+      "label": "Tím Mận Chín"
+    },
+    {
+      "id": 13,
+      "name": "cocoa_bronze",
+      "hex": "#AB6048",
+      "light": "#C97A60",
+      "nutHex": "#312F3E",
+      "symbol": "◈",
+      "label": "Nâu Đồng Cổ"
+    }
+  ],
+  "gameModes": [
+    {
+      "modeId": 1,
+      "modeCode": "NORMAL_CAMPAIGN",
+      "modeNameVi": "Chiến Dịch Phân Loại Nước Cổ Điển (Normal Mode)",
+      "category": "Core Campaign",
+      "unlockLevel": 1,
+      "tubeCapacity": 4,
+      "coreMechanics": "Pour matching top liquid layers; built-in BFS solver getMinSteps",
+      "levelCount": 2000
+    },
+    {
+      "modeId": 2,
+      "modeCode": "DAILY_CHALLENGE",
+      "modeNameVi": "Thử Thách Lịch Hàng Ngày (Daily Challenge)",
+      "category": "Retention Meta",
+      "unlockLevel": 8,
+      "tubeCapacity": 4,
+      "coreMechanics": "Daily puzzle calendar with crown trophies & pass-day retry (A1001/A1002/A1013)",
+      "levelCount": 365
+    },
+    {
+      "modeId": 3,
+      "modeCode": "SPECIAL_GOLD",
+      "modeNameVi": "Màn Chơi Đặc Biệt Săn Vàng (SpecialLevel_Gold)",
+      "category": "Bonus Economy Mode",
+      "unlockLevel": 15,
+      "tubeCapacity": 4,
+      "coreMechanics": "Bonus coin-shower levels (x3 coins) triggered every N main levels",
+      "levelCount": 150
+    },
+    {
+      "modeId": 4,
+      "modeCode": "SPECIAL_LIMITED_TIME",
+      "modeNameVi": "Thử Thách Đếm Ngược Thời Gian (LimitedTimeLevel)",
+      "category": "Speed Arcade Mode",
+      "unlockLevel": 22,
+      "tubeCapacity": 4,
+      "coreMechanics": "Beat the countdown clock to defuse time-lock tubes",
+      "levelCount": 120
+    },
+    {
+      "modeId": 5,
+      "modeCode": "SPECIAL_BIG_PIPE",
+      "modeNameVi": "Màn Chơi Ống Nghiệm Khổng Lồ (SpecialLevel_BigPipe)",
+      "category": "Special Topology Mode",
+      "unlockLevel": 30,
+      "tubeCapacity": 8,
+      "coreMechanics": "Oversized 8-layer tall tubes requiring deep stack planning",
+      "levelCount": 100
+    },
+    {
+      "modeId": 6,
+      "modeCode": "MECHANIC_MARK_HIDDEN",
+      "modeNameVi": "Màn Chơi Nước Ẩn Dấu Hỏi (? Mystery Layers)",
+      "category": "Obstacle Mechanic",
+      "unlockLevel": 5,
+      "tubeCapacity": 4,
+      "coreMechanics": "Hidden layers marked with ? reveal color only when top layer is poured out",
+      "levelCount": 600
+    },
+    {
+      "modeId": 7,
+      "modeCode": "MECHANIC_CURTAIN_CLOTH",
+      "modeNameVi": "Màn Chơi Rèm Che & Chìa Khóa (Curtain Locks)",
+      "category": "Obstacle Mechanic",
+      "unlockLevel": 18,
+      "tubeCapacity": 4,
+      "coreMechanics": "Complete matching color tube to unlock fabric curtains blocking tubes",
+      "levelCount": 350
+    },
+    {
+      "modeId": 8,
+      "modeCode": "MECHANIC_LINKED_SCROLL",
+      "modeNameVi": "Màn Chơi Ống Liên Kết & Băng Chuyền (Linked/Scroll)",
+      "category": "Obstacle Mechanic",
+      "unlockLevel": 35,
+      "tubeCapacity": 4,
+      "coreMechanics": "Twin tubes bound together and scrolling tube queues",
+      "levelCount": 250
+    },
+    {
+      "modeId": 9,
+      "modeCode": "META_JOURNEY_CARD",
+      "modeNameVi": "Hành Trình Khám Phá & Sưu Tập Thẻ Bài (Journey & CardTheme)",
+      "category": "Collection Meta",
+      "unlockLevel": 10,
+      "tubeCapacity": 4,
+      "coreMechanics": "Unlock scenic chapters and collect themed card sets for permanent tube/bg skins",
+      "levelCount": 50
+    },
+    {
+      "modeId": 10,
+      "modeCode": "LIVEOPS_TOWER_RANK",
+      "modeNameVi": "Leo Tháp & Đấu Hạng Bot AI (TowerClimb & RankUI)",
+      "category": "Competitive LiveOps",
+      "unlockLevel": 12,
+      "tubeCapacity": 4,
+      "coreMechanics": "Streak tower + 3-tier Bot AI leaderboard (Lazy, Common, Craze)",
+      "levelCount": 99
+    }
+  ],
+  "iapCatalog": [
+    {
+      "productId": 1,
+      "skuCode": "com.nextai.global.watersort.pack2",
+      "productName": "NextAI Coin Pack XS / Starter Mini",
+      "productType": "CONSUMABLE",
+      "priceUsd": 0.99,
+      "coinsGranted": 500,
+      "undoGranted": 1,
+      "addBottleGranted": 0,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 2,
+      "skuCode": "com.nextai.global.watersort.pack8",
+      "productName": "NextAI Starter Bundle S",
+      "productType": "CONSUMABLE",
+      "priceUsd": 1.99,
+      "coinsGranted": 1200,
+      "undoGranted": 2,
+      "addBottleGranted": 1,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 3,
+      "skuCode": "com.nextai.global.watersort.pack3",
+      "productName": "NextAI Coin & Prop Pack M",
+      "productType": "CONSUMABLE",
+      "priceUsd": 4.99,
+      "coinsGranted": 3000,
+      "undoGranted": 5,
+      "addBottleGranted": 2,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 4,
+      "skuCode": "com.nextai.global.watersort.pack9",
+      "productName": "NextAI Special Offer Pack",
+      "productType": "CONSUMABLE",
+      "priceUsd": 4.99,
+      "coinsGranted": 3500,
+      "undoGranted": 5,
+      "addBottleGranted": 3,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 5,
+      "skuCode": "com.nextai.global.watersort.pack1",
+      "productName": "NextAI Remove Ads Forever (No Ads)",
+      "productType": "NON_CONSUMABLE",
+      "priceUsd": 5.99,
+      "coinsGranted": 0,
+      "undoGranted": 0,
+      "addBottleGranted": 0,
+      "removeAdsPermanent": true
+    },
+    {
+      "productId": 6,
+      "skuCode": "com.nextai.global.watersort.pack4",
+      "productName": "NextAI VIP No-Ads + Booster Bundle",
+      "productType": "NON_CONSUMABLE",
+      "priceUsd": 9.99,
+      "coinsGranted": 5000,
+      "undoGranted": 10,
+      "addBottleGranted": 5,
+      "removeAdsPermanent": true
+    },
+    {
+      "productId": 7,
+      "skuCode": "com.nextai.global.watersort.pack10",
+      "productName": "NextAI Super Value Bundle",
+      "productType": "CONSUMABLE",
+      "priceUsd": 12.99,
+      "coinsGranted": 8000,
+      "undoGranted": 12,
+      "addBottleGranted": 6,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 8,
+      "skuCode": "com.nextai.global.watersort.pack5",
+      "productName": "NextAI Mega Coin Chest",
+      "productType": "CONSUMABLE",
+      "priceUsd": 19.99,
+      "coinsGranted": 15000,
+      "undoGranted": 20,
+      "addBottleGranted": 10,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 9,
+      "skuCode": "com.nextai.global.watersort.pack11",
+      "productName": "NextAI Master Sort Bundle",
+      "productType": "CONSUMABLE",
+      "priceUsd": 29.99,
+      "coinsGranted": 25000,
+      "undoGranted": 35,
+      "addBottleGranted": 15,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 10,
+      "skuCode": "com.nextai.global.watersort.pack6",
+      "productName": "NextAI Royal Treasury Pack",
+      "productType": "CONSUMABLE",
+      "priceUsd": 39.99,
+      "coinsGranted": 36000,
+      "undoGranted": 50,
+      "addBottleGranted": 20,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 11,
+      "skuCode": "com.nextai.global.watersort.pack12",
+      "productName": "NextAI Legend Chest Pack",
+      "productType": "CONSUMABLE",
+      "priceUsd": 49.99,
+      "coinsGranted": 50000,
+      "undoGranted": 70,
+      "addBottleGranted": 30,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 12,
+      "skuCode": "com.nextai.global.watersort.pack7",
+      "productName": "NextAI Ultimate Whale Bundle A",
+      "productType": "CONSUMABLE",
+      "priceUsd": 79.99,
+      "coinsGranted": 90000,
+      "undoGranted": 120,
+      "addBottleGranted": 50,
+      "removeAdsPermanent": false
+    },
+    {
+      "productId": 13,
+      "skuCode": "com.nextai.global.watersort.pack13",
+      "productName": "NextAI Ultimate Whale Bundle B",
+      "productType": "CONSUMABLE",
+      "priceUsd": 79.99,
+      "coinsGranted": 100000,
+      "undoGranted": 150,
+      "addBottleGranted": 60,
+      "removeAdsPermanent": false
+    }
+  ],
+  "abExperiments": [
+    {
+      "expCode": "A1001",
+      "name": "DailyChallenge_UnlockLevel",
+      "description": "Level threshold to unlock Daily Challenge calendar",
+      "variants": [
+        "8",
+        "10",
+        "12"
+      ],
+      "activeVariant": "8"
+    },
+    {
+      "expCode": "A1002",
+      "name": "DailyChallenge_CrownReward",
+      "description": "Coin bonus per monthly crown chest",
+      "variants": [
+        "300",
+        "500",
+        "800"
+      ],
+      "activeVariant": "500"
+    },
+    {
+      "expCode": "A1003",
+      "name": "InitialPropCounts",
+      "description": "Starting Undo/AddBottle/Hint props",
+      "variants": [
+        "3_1_2",
+        "5_2_3",
+        "5_3_5"
+      ],
+      "activeVariant": "5_2_3"
+    },
+    {
+      "expCode": "A1004",
+      "name": "VictoryCoinReward",
+      "description": "Base coins granted per normal level victory",
+      "variants": [
+        "25",
+        "50",
+        "75"
+      ],
+      "activeVariant": "50"
+    },
+    {
+      "expCode": "A1005",
+      "name": "GoldLevel_Frequency",
+      "description": "Interval of normal levels between Special Gold levels",
+      "variants": [
+        "5",
+        "8",
+        "10"
+      ],
+      "activeVariant": "5"
+    },
+    {
+      "expCode": "A1006",
+      "name": "PourAnimationSpeed",
+      "description": "Duration in ms for liquid pouring animation",
+      "variants": [
+        "360",
+        "420",
+        "480"
+      ],
+      "activeVariant": "420"
+    },
+    {
+      "expCode": "A1007",
+      "name": "DifficultySpikeSchedule",
+      "description": "Hard level placement schedule",
+      "variants": [
+        "30_2|35_2|40_2|45_2|50_2",
+        "30_3|35_3|40_3|45_3|50_3"
+      ],
+      "activeVariant": "30_2|35_2|40_2|45_2|50_2"
+    },
+    {
+      "expCode": "A1008",
+      "name": "MysteryWater_IntroLevel",
+      "description": "First level introducing ? mystery liquid layers",
+      "variants": [
+        "5",
+        "7",
+        "9"
+      ],
+      "activeVariant": "5"
+    },
+    {
+      "expCode": "A1009",
+      "name": "JourneyChapterSize",
+      "description": "Levels required to unlock scenic painting chapter",
+      "variants": [
+        "10",
+        "15",
+        "20"
+      ],
+      "activeVariant": "10"
+    },
+    {
+      "expCode": "A1010",
+      "name": "CardDropProbability",
+      "description": "Chance to drop collection card on level win",
+      "variants": [
+        "0.35",
+        "0.50",
+        "0.65"
+      ],
+      "activeVariant": "0.50"
+    },
+    {
+      "expCode": "A1011",
+      "name": "RankBot_ActivityMultiplier",
+      "description": "Score pacing multiplier for Craze/Common/Lazy bots",
+      "variants": [
+        "0.8",
+        "1.0",
+        "1.2"
+      ],
+      "activeVariant": "1.0"
+    },
+    {
+      "expCode": "A1012",
+      "name": "game_ABLifeSystem",
+      "description": "Heart/Life stamina system variant",
+      "variants": [
+        "0",
+        "1",
+        "2"
+      ],
+      "activeVariant": "0"
+    },
+    {
+      "expCode": "A1013",
+      "name": "PlayDailyChallengeTimes_PassDay",
+      "description": "Allow retrying missed past calendar days",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    },
+    {
+      "expCode": "A1014",
+      "name": "CurtainObstacle_UnlockLevel",
+      "description": "Level introducing fabric curtain locks",
+      "variants": [
+        "18",
+        "20"
+      ],
+      "activeVariant": "18"
+    },
+    {
+      "expCode": "A1015",
+      "name": "TowerClimb_StreakTarget",
+      "description": "Consecutive wins required for top tower chest",
+      "variants": [
+        "5",
+        "7",
+        "10"
+      ],
+      "activeVariant": "7"
+    },
+    {
+      "expCode": "A1016",
+      "name": "EndlessGift_ShowLevel",
+      "description": "Unlock level for Endless Gift progression track",
+      "variants": [
+        "12",
+        "15"
+      ],
+      "activeVariant": "12"
+    },
+    {
+      "expCode": "A1017",
+      "name": "UndoCostCoins",
+      "description": "Coin cost to purchase 3 Undo charges",
+      "variants": [
+        "150",
+        "200",
+        "300"
+      ],
+      "activeVariant": "200"
+    },
+    {
+      "expCode": "A1018",
+      "name": "game_ABAddPropPrice",
+      "description": "Coin cost to purchase +1 Extra Tube",
+      "variants": [
+        "450",
+        "600",
+        "800"
+      ],
+      "activeVariant": "600"
+    },
+    {
+      "expCode": "A1019",
+      "name": "HintCostCoins",
+      "description": "Coin cost to execute BFS optimal Hint move",
+      "variants": [
+        "200",
+        "300",
+        "400"
+      ],
+      "activeVariant": "300"
+    },
+    {
+      "expCode": "A1020",
+      "name": "game_ABDifficultyLevel",
+      "description": "Dynamic BFS solver difficulty calibration",
+      "variants": [
+        "standard",
+        "adaptive_bfs"
+      ],
+      "activeVariant": "adaptive_bfs"
+    },
+    {
+      "expCode": "A1021",
+      "name": "LimitedTime_DefaultClock",
+      "description": "Base countdown timer in seconds",
+      "variants": [
+        "60",
+        "75",
+        "90"
+      ],
+      "activeVariant": "75"
+    },
+    {
+      "expCode": "A1022",
+      "name": "BigPipe_UnlockLevel",
+      "description": "Unlock level for 8-layer tall tubes",
+      "variants": [
+        "25",
+        "30"
+      ],
+      "activeVariant": "30"
+    },
+    {
+      "expCode": "A1023",
+      "name": "LinkedPipe_UnlockLevel",
+      "description": "Unlock level for chained twin tubes",
+      "variants": [
+        "35",
+        "40"
+      ],
+      "activeVariant": "35"
+    },
+    {
+      "expCode": "A1024",
+      "name": "ScrollBelt_Speed",
+      "description": "Conveyor belt refill speed",
+      "variants": [
+        "1.0",
+        "1.25"
+      ],
+      "activeVariant": "1.0"
+    },
+    {
+      "expCode": "A1025",
+      "name": "ColorblindOverlay_Default",
+      "description": "Show geometric symbols on liquid layers by default",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    },
+    {
+      "expCode": "A1026",
+      "name": "DailyQuest_TaskCount",
+      "description": "Number of daily missions generated per day",
+      "variants": [
+        "3",
+        "5"
+      ],
+      "activeVariant": "5"
+    },
+    {
+      "expCode": "A1027",
+      "name": "WinStreak_BonusCoins",
+      "description": "Extra coins per streak level",
+      "variants": [
+        "10",
+        "15",
+        "20"
+      ],
+      "activeVariant": "15"
+    },
+    {
+      "expCode": "A1028",
+      "name": "BottleComplete_Confetti",
+      "description": "Particle celebration intensity on tube completion",
+      "variants": [
+        "standard",
+        "enhanced"
+      ],
+      "activeVariant": "enhanced"
+    },
+    {
+      "expCode": "A1029",
+      "name": "ShopStarterPack_Popup",
+      "description": "Show Starter Bundle S offer after Level 10",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    },
+    {
+      "expCode": "A1030",
+      "name": "RewardedAd_ExtraCoins",
+      "description": "Multiplier for watching test rewarded ad on victory",
+      "variants": [
+        "2",
+        "3"
+      ],
+      "activeVariant": "3"
+    },
+    {
+      "expCode": "A1031",
+      "name": "TubeLip_GlassHighlight",
+      "description": "Specular glass shader style",
+      "variants": [
+        "classic",
+        "crystal_glass"
+      ],
+      "activeVariant": "crystal_glass"
+    },
+    {
+      "expCode": "A1032",
+      "name": "HapticFeedback_OnPour",
+      "description": "Vibration pulse when liquid settles",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    },
+    {
+      "expCode": "A1033",
+      "name": "AutoComplete_LastTwoTubes",
+      "description": "Auto-finish when only 1 color remains",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    },
+    {
+      "expCode": "A1036",
+      "name": "game_ABPipeSpine",
+      "description": "Enable fluid meniscus wave animation on tubes",
+      "variants": [
+        "0",
+        "1"
+      ],
+      "activeVariant": "1"
+    }
+  ],
+  "players": {
+    "PLY_NEXTAI_001": {
+      "playerId": "PLY_NEXTAI_001",
+      "displayName": "AquaMaster_VN",
+      "cohortAbGroup": "A1007_02_Global",
+      "currentLevel": 48,
+      "coinsBalance": 1450,
+      "undoProps": 4,
+      "addBottleProps": 2,
+      "hintProps": 3,
+      "streakDays": 5,
+      "crownsCount": 12,
+      "isVipNoAds": false,
+      "unlockedSkins": [
+        "classic_glass",
+        "crystal_flask"
+      ],
+      "unlockedCards": [
+        "CARD_RUBY_01",
+        "CARD_AZURE_02"
+      ],
+      "journeyProgress": 4,
+      "towerFloor": 6,
+      "totalIapUsd": 0,
+      "totalAdRevenueUsd": 0.42,
+      "updatedAt": "2026-10-27T10:00:00Z"
+    },
+    "PLY_NEXTAI_002": {
+      "playerId": "PLY_NEXTAI_002",
+      "displayName": "SapphireQueen",
+      "cohortAbGroup": "A1007_03_Global",
+      "currentLevel": 142,
+      "coinsBalance": 6820,
+      "undoProps": 12,
+      "addBottleProps": 6,
+      "hintProps": 8,
+      "streakDays": 14,
+      "crownsCount": 45,
+      "isVipNoAds": true,
+      "unlockedSkins": [
+        "classic_glass",
+        "crystal_flask",
+        "royal_gold"
+      ],
+      "unlockedCards": [
+        "CARD_RUBY_01",
+        "CARD_AZURE_02",
+        "CARD_EMERALD_03",
+        "CARD_GOLD_04"
+      ],
+      "journeyProgress": 14,
+      "towerFloor": 18,
+      "totalIapUsd": 15.98,
+      "totalAdRevenueUsd": 1.85,
+      "updatedAt": "2026-10-27T10:00:00Z"
+    },
+    "PLY_NEXTAI_003": {
+      "playerId": "PLY_NEXTAI_003",
+      "displayName": "LiquidSolver99",
+      "cohortAbGroup": "A1007_01_EU",
+      "currentLevel": 19,
+      "coinsBalance": 320,
+      "undoProps": 1,
+      "addBottleProps": 0,
+      "hintProps": 1,
+      "streakDays": 2,
+      "crownsCount": 3,
+      "isVipNoAds": false,
+      "unlockedSkins": [
+        "classic_glass"
+      ],
+      "unlockedCards": [
+        "CARD_RUBY_01"
+      ],
+      "journeyProgress": 1,
+      "towerFloor": 2,
+      "totalIapUsd": 0,
+      "totalAdRevenueUsd": 0.11,
+      "updatedAt": "2026-10-27T10:00:00Z"
+    },
+    "PLY_NEXTAI_004": {
+      "playerId": "PLY_NEXTAI_004",
+      "displayName": "GrandAlchemist",
+      "cohortAbGroup": "A1007_02_Global",
+      "currentLevel": 310,
+      "coinsBalance": 24500,
+      "undoProps": 34,
+      "addBottleProps": 15,
+      "hintProps": 20,
+      "streakDays": 31,
+      "crownsCount": 98,
+      "isVipNoAds": true,
+      "unlockedSkins": [
+        "classic_glass",
+        "crystal_flask",
+        "royal_gold",
+        "cyber_neon"
+      ],
+      "unlockedCards": [
+        "CARD_RUBY_01",
+        "CARD_AZURE_02",
+        "CARD_EMERALD_03",
+        "CARD_GOLD_04",
+        "CARD_AMETHYST_05"
+      ],
+      "journeyProgress": 31,
+      "towerFloor": 30,
+      "totalIapUsd": 45.96,
+      "totalAdRevenueUsd": 3.6,
+      "updatedAt": "2026-10-27T10:00:00Z"
+    },
+    "PLY_NEXTAI_005": {
+      "playerId": "PLY_NEXTAI_005",
+      "displayName": "PuzzleZen",
+      "cohortAbGroup": "A1007_01_default",
+      "currentLevel": 85,
+      "coinsBalance": 2100,
+      "undoProps": 5,
+      "addBottleProps": 2,
+      "hintProps": 4,
+      "streakDays": 7,
+      "crownsCount": 21,
+      "isVipNoAds": false,
+      "unlockedSkins": [
+        "classic_glass",
+        "crystal_flask"
+      ],
+      "unlockedCards": [
+        "CARD_RUBY_01",
+        "CARD_AZURE_02",
+        "CARD_EMERALD_03"
+      ],
+      "journeyProgress": 8,
+      "towerFloor": 11,
+      "totalIapUsd": 1.99,
+      "totalAdRevenueUsd": 0.94,
+      "updatedAt": "2026-10-27T10:00:00Z"
+    }
+  },
+  "transactions": {},
+  "bots": [
+    {
+      "botId": "BOT_NEXTAI_01",
+      "botName": "AlphaChem_AI",
+      "behaviorType": "Craze",
+      "weeklyScore": 1420,
+      "growthRatePerHour": 18
+    },
+    {
+      "botId": "BOT_NEXTAI_02",
+      "botName": "NeonPours_AI",
+      "behaviorType": "Craze",
+      "weeklyScore": 1290,
+      "growthRatePerHour": 15
+    },
+    {
+      "botId": "BOT_NEXTAI_03",
+      "botName": "RubyFlask_AI",
+      "behaviorType": "Common",
+      "weeklyScore": 860,
+      "growthRatePerHour": 7
+    },
+    {
+      "botId": "BOT_NEXTAI_04",
+      "botName": "CobaltWave_AI",
+      "behaviorType": "Common",
+      "weeklyScore": 740,
+      "growthRatePerHour": 6
+    },
+    {
+      "botId": "BOT_NEXTAI_05",
+      "botName": "CalmDroplet_AI",
+      "behaviorType": "Lazy",
+      "weeklyScore": 390,
+      "growthRatePerHour": 2
+    },
+    {
+      "botId": "BOT_NEXTAI_06",
+      "botName": "SleepyTube_AI",
+      "behaviorType": "Lazy",
+      "weeklyScore": 240,
+      "growthRatePerHour": 1
+    }
+  ],
+  "telemetryEvents": []
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: Bg_Card / CardPanel / CardThemeUI / CardItem
+    Uses card_buttombg.png, card_topbg.png, card_biaotibg.png, card_rewardbg.png, card_zhuhuo.png,
+    card_theme1_2.png, card_theme1bg.png, card_kamian1..3.png, card_kabei.png
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_tab_card"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_card_bg">
+
+    <ImageView
+        android:id="@+id/img_card_title_ribbon"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="76dp"
+        android:contentDescription="@string/card_title"
+        android:tag="@string/asset_sprite_card_title_ribbon" />
+</FrameLayout>

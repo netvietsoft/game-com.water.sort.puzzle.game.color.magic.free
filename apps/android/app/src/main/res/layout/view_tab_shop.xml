@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Original Unity Hierarchy Blueprint: Bg_Shop / SimpleShopUI / ShopUI
+    Uses shop_gift1bg.png, shop_gift2bg2.png, shop_coinbg.png, shop_button1..3.png
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_tab_shop"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:tag="@string/asset_tex_shop_bg">
+
+    <LinearLayout
+        android:id="@+id/shop_scroll_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="86dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="80dp">
+
+        <!-- No Ads Banner (shop_gift1bg.png : 1080 x 224) -->
+        <FrameLayout
+            android:id="@+id/card_shop_no_ads"
+            android:layout_width="match_parent"
+            android:layout_height="82dp"
+            android:tag="@string/asset_sprite_shop_noads_banner">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start|center_vertical"
+                android:layout_marginStart="88dp"
+                android:text="@string/shop_bundle_no_ads_title"
+                android:textColor="@color/ui_text_white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <!-- Super Value Bundle (shop_gift2bg2.png 9-sliced : 950 x 555) -->
+        <FrameLayout
+            android:id="@+id/card_shop_super_bundle"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/shop_bundle_card_height"
+            android:layout_marginTop="10dp"
+            android:tag="@string/asset_sprite_shop_bundle_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center_horizontal"
+                android:layout_marginTop="10dp"
+                android:text="@string/shop_bundle_super_title"
+                android:textColor="@color/ui_text_brown_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <!-- Coin Pack Row (shop_coinbg.png 9-sliced : 950 x 214) -->
+        <FrameLayout
+            android:id="@+id/row_shop_coin_pack_1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/shop_coin_row_height"
+            android:layout_marginTop="10dp"
+            android:tag="@string/asset_sprite_shop_coin_row_bg" />
+    </LinearLayout>
+</FrameLayout>
